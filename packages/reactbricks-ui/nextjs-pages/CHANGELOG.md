@@ -1,5 +1,16 @@
 # @reactbricks/reactbricks-ui
 
+## 0.3.0
+
+### Minor Changes
+
+- Update React Bricks dependency
+
+### Patch Changes
+
+- Updated dependencies
+  - @reactbricks/reactbricks-ui-tailwind-config@0.1.1
+
 ## 0.2.3
 
 ### Patch Changes

@@ -1,5 +1,12 @@
 # @reactbricks/nextjs-app
 
+## 0.3.2
+
+### Patch Changes
+
+- Updated dependencies
+  - @reactbricks/reactbricks-ui-rsc@0.3.0
+
 ## 0.3.1
 
 ### Patch Changes
