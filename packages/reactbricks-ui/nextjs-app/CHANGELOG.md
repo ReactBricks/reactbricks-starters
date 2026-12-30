@@ -1,5 +1,11 @@
 # @reactbricks/reactbricks-ui-rsc
 
+## 0.4.0
+
+### Minor Changes
+
+- Update React Bricks dependency
+
 ## 0.3.0
 
 ### Minor Changes

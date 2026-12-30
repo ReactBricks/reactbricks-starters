@@ -1,5 +1,16 @@
 # @reactbricks/astro
 
+## 0.3.0
+
+### Minor Changes
+
+- Update React Bricks dependency
+
+### Patch Changes
+
+- Updated dependencies
+  - @reactbricks/reactbricks-ui-astro@0.4.0
+
 ## 0.2.5
 
 ### Patch Changes

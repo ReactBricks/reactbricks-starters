@@ -52,8 +52,8 @@ importers:
         specifier: '>=19'
         version: 19.2.4
       react-bricks:
-        specifier: 5.8.0
-        version: 5.8.0(@babel/core@7.29.0)(@types/react@19.2.18)(react-dom@19.2.4(react@19.2.4))(react@19.2.4)(tailwindcss@4.2.1)(use-sync-external-store@1.6.0(react@19.2.4))
+        specifier: 5.8.1
+        version: 5.8.1(@babel/core@7.29.0)(@types/react@19.2.18)(react-dom@19.2.4(react@19.2.4))(react@19.2.4)(tailwindcss@4.2.1)(use-sync-external-store@1.6.0(react@19.2.4))
       react-dom:
         specifier: '>=19'
         version: 19.2.4(react@19.2.4)
@@ -92,8 +92,8 @@ importers:
         specifier: ^19.2.0
         version: 19.2.4
       react-bricks:
-        specifier: 5.8.0
-        version: 5.8.0(@babel/core@7.29.0)(@types/react@19.2.18)(react-dom@19.2.4(react@19.2.4))(react@19.2.4)(tailwindcss@4.2.1)(use-sync-external-store@1.6.0(react@19.2.4))
+        specifier: 5.8.1
+        version: 5.8.1(@babel/core@7.29.0)(@types/react@19.2.18)(react-dom@19.2.4(react@19.2.4))(react@19.2.4)(tailwindcss@4.2.1)(use-sync-external-store@1.6.0(react@19.2.4))
       react-dom:
         specifier: ^19.2.0
         version: 19.2.4(react@19.2.4)
@@ -150,8 +150,8 @@ importers:
         specifier: ^19.2.0
         version: 19.2.4
       react-bricks:
-        specifier: 5.8.0
-        version: 5.8.0(@babel/core@7.29.0)(@types/react@19.2.18)(react-dom@19.2.4(react@19.2.4))(react@19.2.4)(tailwindcss@4.2.1)(use-sync-external-store@1.6.0(react@19.2.4))
+        specifier: 5.8.1
+        version: 5.8.1(@babel/core@7.29.0)(@types/react@19.2.18)(react-dom@19.2.4(react@19.2.4))(react@19.2.4)(tailwindcss@4.2.1)(use-sync-external-store@1.6.0(react@19.2.4))
       react-dom:
         specifier: ^19.2.0
         version: 19.2.4(react@19.2.4)
@@ -199,8 +199,8 @@ importers:
         specifier: ^19
         version: 19.2.4
       react-bricks:
-        specifier: 5.8.0
-        version: 5.8.0(@babel/core@7.29.0)(@types/react@19.2.18)(react-dom@19.2.4(react@19.2.4))(react@19.2.4)(tailwindcss@4.2.1)(use-sync-external-store@1.6.0(react@19.2.4))
+        specifier: 5.8.1
+        version: 5.8.1(@babel/core@7.29.0)(@types/react@19.2.18)(react-dom@19.2.4(react@19.2.4))(react@19.2.4)(tailwindcss@4.2.1)(use-sync-external-store@1.6.0(react@19.2.4))
       react-dom:
         specifier: ^19
         version: 19.2.4(react@19.2.4)
@@ -245,8 +245,8 @@ importers:
         specifier: ^19
         version: 19.2.4
       react-bricks:
-        specifier: 5.8.0
-        version: 5.8.0(@babel/core@7.29.0)(@types/react@19.2.18)(react-dom@19.2.4(react@19.2.4))(react@19.2.4)(tailwindcss@4.2.1)(use-sync-external-store@1.6.0(react@19.2.4))
+        specifier: 5.8.1
+        version: 5.8.1(@babel/core@7.29.0)(@types/react@19.2.18)(react-dom@19.2.4(react@19.2.4))(react@19.2.4)(tailwindcss@4.2.1)(use-sync-external-store@1.6.0(react@19.2.4))
       react-dom:
         specifier: ^19
         version: 19.2.4(react@19.2.4)
@@ -291,8 +291,8 @@ importers:
         specifier: ^19
         version: 19.2.4
       react-bricks:
-        specifier: 5.8.0
-        version: 5.8.0(@babel/core@7.29.0)(@types/react@19.2.18)(react-dom@19.2.4(react@19.2.4))(react@19.2.4)(tailwindcss@4.2.1)(use-sync-external-store@1.6.0(react@19.2.4))
+        specifier: 5.8.1
+        version: 5.8.1(@babel/core@7.29.0)(@types/react@19.2.18)(react-dom@19.2.4(react@19.2.4))(react@19.2.4)(tailwindcss@4.2.1)(use-sync-external-store@1.6.0(react@19.2.4))
       react-dom:
         specifier: ^19
         version: 19.2.4(react@19.2.4)
@@ -362,8 +362,8 @@ importers:
         specifier: ^19
         version: 19.2.4
       react-bricks:
-        specifier: 5.8.0
-        version: 5.8.0(@babel/core@7.29.0)(@types/react@19.2.18)(react-dom@19.2.4(react@19.2.4))(react@19.2.4)(tailwindcss@4.2.1)(use-sync-external-store@1.6.0(react@19.2.4))
+        specifier: 5.8.1
+        version: 5.8.1(@babel/core@7.29.0)(@types/react@19.2.18)(react-dom@19.2.4(react@19.2.4))(react@19.2.4)(tailwindcss@4.2.1)(use-sync-external-store@1.6.0(react@19.2.4))
       react-dom:
         specifier: ^19
         version: 19.2.4(react@19.2.4)
@@ -450,8 +450,8 @@ importers:
         specifier: ^19
         version: 19.2.4
       react-bricks:
-        specifier: 5.8.0
-        version: 5.8.0(@babel/core@7.29.0)(@types/react@19.2.18)(react-dom@19.2.4(react@19.2.4))(react@19.2.4)(tailwindcss@4.2.1)(use-sync-external-store@1.6.0(react@19.2.4))
+        specifier: 5.8.1
+        version: 5.8.1(@babel/core@7.29.0)(@types/react@19.2.18)(react-dom@19.2.4(react@19.2.4))(react@19.2.4)(tailwindcss@4.2.1)(use-sync-external-store@1.6.0(react@19.2.4))
       react-dom:
         specifier: ^19
         version: 19.2.4(react@19.2.4)
@@ -544,8 +544,8 @@ importers:
         specifier: ^19
         version: 19.2.4
       react-bricks:
-        specifier: 5.8.0
-        version: 5.8.0(@babel/core@7.29.0)(@types/react@19.2.18)(react-dom@19.2.4(react@19.2.4))(react@19.2.4)(tailwindcss@4.2.1)(use-sync-external-store@1.6.0(react@19.2.4))
+        specifier: 5.8.1
+        version: 5.8.1(@babel/core@7.29.0)(@types/react@19.2.18)(react-dom@19.2.4(react@19.2.4))(react@19.2.4)(tailwindcss@4.2.1)(use-sync-external-store@1.6.0(react@19.2.4))
       react-dom:
         specifier: ^19
         version: 19.2.4(react@19.2.4)
@@ -4482,8 +4482,8 @@ packages:
       react: ^16.14.0 || ^17 || ^18 || ^19
       react-dom: ^16.14.0 || ^17 || ^18 || ^19
 
-  react-bricks@5.8.0:
-    resolution: {integrity: sha512-BfDcOu+4HiOwk/SXHr1tW2QO+kvfAsqbwG15ej9VfJX2JjuMkfeNf4uL3Et9hMbAr4mNsHP1ghwsbeiXTP3ChA==}
+  react-bricks@5.8.1:
+    resolution: {integrity: sha512-ogmOtNrtoLdUl8KRQDbU1L7WFN5XqceY219+MILFwlWZOYqsFg9qpYaX/+3I+rQDdoSIv+bVbOQoUpuj3jbBXA==}
     peerDependencies:
       react: '>=18'
       react-dom: '>=18'
@@ -9715,7 +9715,7 @@ snapshots:
       react-overlays: 5.2.1(react-dom@19.2.4(react@19.2.4))(react@19.2.4)
       uncontrollable: 7.2.1(react@19.2.4)
 
-  react-bricks@5.8.0(@babel/core@7.29.0)(@types/react@19.2.18)(react-dom@19.2.4(react@19.2.4))(react@19.2.4)(tailwindcss@4.2.1)(use-sync-external-store@1.6.0(react@19.2.4)):
+  react-bricks@5.8.1(@babel/core@7.29.0)(@types/react@19.2.18)(react-dom@19.2.4(react@19.2.4))(react@19.2.4)(tailwindcss@4.2.1)(use-sync-external-store@1.6.0(react@19.2.4)):
     dependencies:
       '@headlessui/react': 2.2.9(react-dom@19.2.4(react@19.2.4))(react@19.2.4)
       '@headlessui/tailwindcss': 0.2.2(tailwindcss@4.2.1)

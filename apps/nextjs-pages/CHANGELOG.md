@@ -1,5 +1,16 @@
 # @reactbricks/nextjs-pages
 
+## 0.4.0
+
+### Minor Changes
+
+- Update React Bricks dependency
+
+### Patch Changes
+
+- Updated dependencies
+  - @reactbricks/reactbricks-ui@0.4.0
+
 ## 0.3.2
 
 ### Patch Changes

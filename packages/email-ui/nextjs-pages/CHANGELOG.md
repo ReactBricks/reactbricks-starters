@@ -1,5 +1,11 @@
 # @reactbricks/email-ui
 
+## 0.4.0
+
+### Minor Changes
+
+- Update React Bricks dependency
+
 ## 0.3.3
 
 ### Patch Changes
