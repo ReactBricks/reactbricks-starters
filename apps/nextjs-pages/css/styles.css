@@ -1,2 +1,34 @@
 @import '@reactbricks/reactbricks-ui/styles.css';
 /* @import '@reactbricks/email-ui/styles.css'; <<EMAIL_BRICKS>> */
+
+.ai-image {
+  position: relative;
+  display: inline-grid;
+  max-width: 100%;
+  vertical-align: middle;
+}
+
+/* Keep centered images centered in the starter's logo and blog bricks. */
+.ai-image:has(> img.mx-auto) {
+  display: grid;
+  width: fit-content;
+  margin-inline: auto;
+}
+
+/* Absolute images already have a positioned container for the overlay. */
+.ai-image:has(> img.absolute) {
+  display: contents;
+}
+
+.ai-image-label {
+  position: absolute;
+  bottom: 8px;
+  left: 8px;
+  background: rgb(0 0 0 / 75%);
+  color: white;
+  font-size: 12px;
+  line-height: 1.4;
+  padding: 2px 6px;
+  border-radius: 4px;
+  pointer-events: none;
+}

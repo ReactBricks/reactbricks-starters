@@ -1,6 +1,7 @@
 import { reactBricksAstroStore, types } from 'react-bricks/astro'
 import bricks from './bricks'
 import pageTypes from './pageTypes'
+import renderAiImageLabel from './renderAiImageLabel'
 
 const navigate = (path: string) => {
   if (typeof window !== 'undefined' && window.location) {
@@ -41,6 +42,7 @@ const config: types.ReactBricksConfig = {
   loginUI: {},
   contentClassName: '',
   renderLocalLink,
+  renderAiImageLabel,
   navigate,
   loginPath: '/admin',
   editorPath: '/admin/editor',

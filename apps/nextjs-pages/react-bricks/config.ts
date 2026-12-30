@@ -4,6 +4,7 @@ import { types } from 'react-bricks/frontend'
 import NextLink from './NextLink'
 import bricks from './bricks'
 import pageTypes from './pageTypes'
+import renderAiImageLabel from './renderAiImageLabel'
 
 const config: types.ReactBricksConfig = {
   appId: process.env.NEXT_PUBLIC_APP_ID || '',
@@ -17,6 +18,7 @@ const config: types.ReactBricksConfig = {
   contentClassName: '',
   //defaultTheme: "",
   renderLocalLink: NextLink,
+  renderAiImageLabel,
   navigate: (path: string) => Router.push(path),
   loginPath: '/admin',
   editorPath: '/admin/editor',

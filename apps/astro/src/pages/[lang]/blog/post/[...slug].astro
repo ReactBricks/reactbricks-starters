@@ -68,5 +68,7 @@ if (!pageOk) {
     }
   </style>
 
-  <PageViewer page={pageOk} main />
+  <div data-ai-assisted={pageOk.meta.aiAssisted ? 'true' : undefined}>
+    <PageViewer page={pageOk} main />
+  </div>
 </BaseLayout>

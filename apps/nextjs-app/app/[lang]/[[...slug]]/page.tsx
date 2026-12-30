@@ -118,7 +118,9 @@ export default async function Page(props: {
     <>
       {page?.meta && <JsonLd page={page}></JsonLd>}
       {pageOk && !errorPage && !errorNoKeys && (
-        <PageViewer page={pageOk} main />
+        <div data-ai-assisted={pageOk.meta.aiAssisted ? 'true' : undefined}>
+          <PageViewer page={pageOk} main />
+        </div>
       )}
       {errorNoKeys && <ErrorNoKeys />}
       {errorPage && <ErrorNoPage />}

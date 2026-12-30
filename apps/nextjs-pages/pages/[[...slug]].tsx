@@ -57,7 +57,9 @@ const Page: React.FC<PageProps> = ({
           ) : (
             <ErrorNoHeader />
           )}
-          <PageViewer page={pageOk} main />
+          <div data-ai-assisted={pageOk.meta.aiAssisted ? 'true' : undefined}>
+            <PageViewer page={pageOk} main />
+          </div>
           {footerOk && !errorFooter ? (
             <PageViewer page={footerOk} />
           ) : (

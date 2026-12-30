@@ -4,6 +4,7 @@ import { types } from 'react-bricks/rsc'
 import bricks from './bricks'
 import pageTypes from './pageTypes'
 import NextLink from './NextLink'
+import renderAiImageLabel from './renderAiImageLabel'
 
 const config: types.ReactBricksConfig = {
   appId: process.env.NEXT_PUBLIC_APP_ID || '',
@@ -16,6 +17,7 @@ const config: types.ReactBricksConfig = {
   loginUI: {},
   contentClassName: '',
   renderLocalLink: NextLink,
+  renderAiImageLabel,
   navigate: (path: string) => {},
   loginPath: '/admin',
   editorPath: '/admin/editor',
